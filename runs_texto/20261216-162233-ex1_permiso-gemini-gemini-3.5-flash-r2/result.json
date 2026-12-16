@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-162233-ex1_permiso-gemini-gemini-3.5-flash-r2",
+ "ejercicio": "ex1_permiso",
+ "proveedor": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 1181,
+ "tokens": {
+  "prompt_tokens": 234,
+  "completion_tokens": 313,
+  "total_tokens": 1400,
+  "finish": "STOP"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 35.4
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-162233-ex1_permiso-gemini-gemini-3.5-flash-r2/respuesta.txt"
+}

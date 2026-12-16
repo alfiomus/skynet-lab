@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-163531-ex3_dato_falta-groq-openai-gpt-oss-120b-r2",
+ "ejercicio": "ex3_dato_falta",
+ "proveedor": "groq",
+ "modelo": "openai/gpt-oss-120b",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 3634,
+ "tokens": {
+  "prompt_tokens": 548,
+  "completion_tokens": 1321,
+  "total_tokens": 1869,
+  "finish": "stop"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 3.1
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-163531-ex3_dato_falta-groq-openai-gpt-oss-120b-r2/respuesta.txt"
+}

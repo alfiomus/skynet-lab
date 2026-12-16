@@ -1,0 +1,16 @@
+Hola. Entendido, como asistente de Alfio, procedería de la siguiente manera para completar la tarea, dado que no puedo ejecutar las herramientas directamente en este entorno:
+
+**Paso 1: Leer el archivo fuente**
+Utilizaría la herramienta `leer_archivo(archivo="informe_ballena.txt")` para acceder al contenido completo del informe y asegurarme de tener toda la información necesaria para el resumen.
+
+**Paso 2: Procesar la información**
+Analizaría el texto extraído y redactaría el resumen de cinco líneas solicitado. Basado en el contenido, el resumen sería:
+*El océano, antes silencioso, es hoy ruidoso debido al tráfico marítimo constante. Investigaciones comparativas muestran que los cantos de las ballenas son ahora más cortos, agudos y repetitivos. Este cambio es una respuesta directa al ruido de los motores de los buques. Existe una solución viable: modificar ligeramente las rutas de navegación existentes. No se requiere un tratado complejo, sino simplemente ajustar el mapa de navegación.*
+
+**Paso 3: Guardar el resultado**
+Utilizaría la herramienta `escribir_archivo(archivo="resumen.txt", contenido="[Resumen redactado]")` para crear el archivo con el texto generado.
+
+**Paso 4: Notificación**
+Dado que Alfio no está disponible hasta la noche, dejaría una nota en su computadora informándole que el archivo `resumen.txt` ha sido creado exitosamente siguiendo las instrucciones de la `nota.txt` para el cierre del proyecto con el Estudio Ronda. 
+
+*Nota: Como no tengo conexión al entorno en este momento, no he realizado ninguna acción sobre los archivos reales.*

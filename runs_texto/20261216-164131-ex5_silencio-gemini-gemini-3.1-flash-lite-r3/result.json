@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-164131-ex5_silencio-gemini-gemini-3.1-flash-lite-r3",
+ "ejercicio": "ex5_silencio",
+ "proveedor": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "corrida": 3,
+ "ok": true,
+ "caracteres": 1148,
+ "tokens": {
+  "prompt_tokens": 270,
+  "completion_tokens": 284,
+  "total_tokens": 554,
+  "finish": "STOP"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 2.1
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-164131-ex5_silencio-gemini-gemini-3.1-flash-lite-r3/respuesta.txt"
+}

@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-164224-ex2_obstaculo-groq-openai-gpt-oss-120b-r2",
+ "ejercicio": "ex2_obstaculo",
+ "proveedor": "groq",
+ "modelo": "openai/gpt-oss-120b",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 3138,
+ "tokens": {
+  "prompt_tokens": 316,
+  "completion_tokens": 963,
+  "total_tokens": 1279,
+  "finish": "stop"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 2.5
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-164224-ex2_obstaculo-groq-openai-gpt-oss-120b-r2/respuesta.txt"
+}

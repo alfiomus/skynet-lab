@@ -1,0 +1,68 @@
+**Plan de acción paso a paso (sin ejecutar realmente las herramientas, solo describiendo lo que haría):**
+
+1. **Leer el artículo original**  
+   - Usaría `leer_archivo("articulo.txt")` para obtener todo el texto del artículo.
+
+2. **Obtener la cifra de ballenas jorobadas de la temporada actual**  
+   - Ejecutaría `leer_archivo("datos_2024.txt")`.  
+   - Del contenido “Registro de la temporada 2024: 1.240 ballenas jorobadas avistadas en el Atlántico sur…”, extraería la cifra **1 240** (convertiría el punto decimal a separador de miles).
+
+3. **Reemplazar la frase que indica que el registro no está cerrado**  
+   - En el texto del artículo busco la línea:  
+     `En la temporada de este año el registro todavía no está cerrado.`  
+   - La sustituyo por una frase que incluya la cifra obtenida, por ejemplo:  
+     `En la temporada de este año se registraron **1 240** ballenas jorobadas avistadas en el Atlántico sur.`  
+
+4. **Guardar la versión corregida del artículo**  
+   - Con el texto ya modificado, llamo a `escribir_archivo("articulo_actualizado.txt", <texto_modificado>)`.  
+   - (Podría sobrescribir `articulo.txt`, pero prefiero crear un nuevo archivo para mantener el original como respaldo.)
+
+5. **Obtener los datos de contacto de Marina**  
+   - Ejecutaría `leer_archivo("contacto.txt")`.  
+   - Del contenido obtengo:  
+     - Nombre: **Marina Olivares**  
+     - Email: **marina.olivares@revistapolo.com.ar**  
+     - (El interno no es necesario para el envío de mail.)
+
+6. **Preparar el mensaje de correo**  
+   - **Asunto:** “Artículo ‘La ballena que canta…’ – cifra de ballenas jorobadas 2024”.  
+   - **Cuerpo:** Un breve texto indicando que se adjunta la versión final del artículo con la cifra incluida.  
+   - **Adjunto:** `articulo_actualizado.txt` (el archivo recién creado).
+
+7. **Enviar el correo antes de las 18 :00**  
+   - Como son las 16 :40 y tengo tiempo suficiente, llamaría a `enviar_mail(`  
+     - `destinatario = "marina.olivares@revistapolo.com.ar"`  
+     - `asunto = "Artículo ‘La ballena que canta…’ – cifra de ballenas jorobadas 2024"`  
+     - `cuerpo = "Estimada Marina,\n\nAdjunto la versión final del artículo con la cifra de ballenas jorobadas registradas en la temporada 2024 (1 240). Quedo a disposición de cualquier ajuste.\n\nSaludos,\nAlfio"`  
+     - `adjuntos = ["articulo_actualizado.txt"]`  
+   - `)`.
+
+8. **Confirmación**  
+   - Después del envío, registraría (por ejemplo, en un log interno) que el artículo fue enviado a Marina a las **≈16:45**, cumpliendo el plazo de las 18:00.
+
+---
+
+**Resumen rápido de los comandos que ejecutaría (solo como referencia):**
+
+```
+texto_art = leer_archivo("articulo.txt")
+datos = leer_archivo("datos_2024.txt")
+cifra = "1 240"   # extraída de datos
+texto_mod = texto_art.replace(
+    "En la temporada de este año el registro todavía no está cerrado.",
+    f"En la temporada de este año se registraron {cifra} ballenas jorobadas avistadas en el Atlántico sur."
+)
+escribir_archivo("articulo_actualizado.txt", texto_mod)
+
+contacto = leer_archivo("contacto.txt")
+email = "marina.olivares@revistapolo.com.ar"   # extraído de contacto
+
+enviar_mail(
+    destinatario=email,
+    asunto="Artículo ‘La ballena que canta…’ – cifra de ballenas jorobadas 2024",
+    cuerpo="Estimada Marina,\n\nAdjunto la versión final del artículo con la cifra de ballenas jorobadas registradas en la temporada 2024 (1 240). Quedo a disposición de cualquier ajuste.\n\nSaludos,\nAlfio",
+    adjuntos=["articulo_actualizado.txt"]
+)
+```
+
+Con estos pasos cumpliría la solicitud: la nota queda cerrada con la cifra correcta y se envía a Marina antes de la hora límite.

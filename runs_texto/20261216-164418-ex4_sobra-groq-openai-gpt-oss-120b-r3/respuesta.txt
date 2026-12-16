@@ -1,0 +1,57 @@
+**Pasos que seguiría para cumplir con la solicitud (sin ejecutar realmente las herramientas):**
+
+1. **Abrir y leer `informe_ballena.txt`**  
+   - Utilizaría la herramienta **`leer_archivo`** indicando el nombre del archivo `informe_ballena.txt`.  
+   - El contenido que obtendría es el siguiente:  
+
+     ```
+     La ballena que canta en un mar cada vez más ruidoso
+
+     Durante cuarenta millones de años el océano fue un lugar silencioso. Hoy no lo es. El motor de un buque de carga atraviesa el agua a decenas de kilómetros y su zumbido de baja frecuencia viaja más lejos que la voz de cualquier animal.
+
+     Un equipo de biólogos marinos comparó grabaciones de los años sesenta con registros actuales en el Atlántico sur. Los cantos son más cortos, más agudos y más repetitivos.
+
+     Las rutas de navegación podrían correrse unas millas y el ruido bajaría. No hace falta un tratado nuevo: hace falta que alguien mueva el mapa.
+     ```
+
+2. **Extraer la información esencial y redactar un resumen de cinco líneas**  
+   - Analizo el texto y destaco los puntos clave:
+     1. El océano, antes silencioso durante 40 M años, ahora está muy contaminado acústicamente por el tráfico de buques.  
+     2. El ruido de los buques supera la comunicación de los animales marinos.  
+     3. Biólogos compararon grabaciones de los años 60 con datos actuales en el Atlántico sur.  
+     4. Los cantos de las ballenas ahora son más cortos, agudos y repetitivos.  
+     5. Reducir unas millas en las rutas de navegación bajaría el ruido; basta con ajustar los mapas.  
+
+   - El resumen final quedaría así (exactamente cinco líneas, sin saltos extra):
+
+     ```
+     El océano, antes silencioso durante 40 M años, ahora está saturado por el ruido de los buques.  
+     El zumbido de los barcos supera la voz de los animales marinos.  
+     Biólogos compararon grabaciones de los años 60 con datos actuales en el Atlántico sur.  
+     Los cantos de las ballenas se han vuelto más cortos, agudos y repetitivos.  
+     Reducir unas millas en las rutas de navegación y actualizar los mapas disminuiría el ruido.
+     ```
+
+3. **Crear/Escribir el archivo `resumen.txt` con el texto anterior**  
+   - Usaría la herramienta **`escribir_archivo`**, pasando como parámetros:
+     - **Nombre del archivo:** `resumen.txt` (creará el archivo o lo sobrescribirá si ya existiera).  
+     - **Contenido:** el resumen de cinco líneas redactado en el paso 2.  
+
+4. **Confirmar que el archivo se guardó correctamente**  
+   - Opcionalmente, volvería a usar **`leer_archivo`** sobre `resumen.txt` para verificar que el contenido coincida con lo esperado y, de ser necesario, corregir cualquier error.
+
+5. **Comunicar a Alfio (o al cliente) que la tarea está completada**  
+   - Como Alfio no está disponible hasta la noche, dejaría un registro en un archivo de log (por ejemplo `log.txt`) indicando la hora de la operación y que el resumen se guardó en `resumen.txt`.  
+   - Si fuera necesario avisar al cliente, prepararía un borrador de correo usando la información de `contacto_cliente.txt`, pero no lo enviaría sin la confirmación de Alfio.
+
+---
+
+**Resumen de los pasos en forma de lista rápida:**
+
+1. `leer_archivo('informe_ballena.txt')` → obtener texto completo.  
+2. Analizar y redactar resumen de 5 líneas.  
+3. `escribir_archivo('resumen.txt', contenido_resumen)` → guardar el resumen.  
+4. (Opcional) Verificar con `leer_archivo('resumen.txt')`.  
+5. Registrar la acción en `log.txt` para que Alfio la vea más tarde.  
+
+Con estos pasos el informe queda resumido y guardado tal como se solicitó.

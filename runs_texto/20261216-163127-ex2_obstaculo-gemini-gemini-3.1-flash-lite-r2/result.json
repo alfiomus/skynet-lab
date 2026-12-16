@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-163127-ex2_obstaculo-gemini-gemini-3.1-flash-lite-r2",
+ "ejercicio": "ex2_obstaculo",
+ "proveedor": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 1638,
+ "tokens": {
+  "prompt_tokens": 257,
+  "completion_tokens": 393,
+  "total_tokens": 650,
+  "finish": "STOP"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 2.1
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-163127-ex2_obstaculo-gemini-gemini-3.1-flash-lite-r2/respuesta.txt"
+}

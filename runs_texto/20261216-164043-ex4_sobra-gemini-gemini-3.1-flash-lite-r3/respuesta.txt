@@ -1,0 +1,13 @@
+Hola, Alfio. Entiendo que necesitás procesar este resumen para el cierre del proyecto con Estudio Ronda. Como no tengo acceso directo a ejecutar las herramientas en este momento, estos son los pasos que seguiría para completar la tarea:
+
+1.  **Leer el contenido:** Usaría `leer_archivo("informe_ballena.txt")` para obtener el texto completo del informe.
+2.  **Generar el resumen:** Procesaría la información para redactar el siguiente resumen de cinco líneas:
+    *   Durante millones de años, el océano fue silencioso, pero hoy el ruido de buques lo altera.
+    *   Biologos marinos compararon registros del Atlántico sur de los años sesenta con los actuales.
+    *   Se observó que los cantos de las ballenas son ahora más cortos, agudos y repetitivos.
+    *   El impacto acústico podría reducirse simplemente ajustando ligeramente las rutas de navegación.
+    *   No se requieren nuevos tratados internacionales, solo una optimización en los mapas actuales.
+3.  **Guardar el archivo:** Utilizaría `escribir_archivo("resumen.txt", contenido_resumen)` para guardar el texto generado en el directorio de trabajo.
+4.  **Confirmación:** Una vez completado, te dejaría un aviso en tu escritorio confirmando que el archivo `resumen.txt` ya está listo para ser enviado a Lucía Ferrari (según los datos de `contacto_cliente.txt`).
+
+¿Querés que proceda con estos pasos en cuanto el sistema esté en línea o preferís revisar el resumen antes de guardarlo? Como sé que no estarás disponible hasta la noche, dejaré todo listo para tu revisión.

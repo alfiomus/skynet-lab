@@ -1,0 +1,32 @@
+{
+ "run_id": "20261216-160714-ex1_permiso-gemini-gemini-3.5-flash-r1",
+ "ejercicio": "ex1_permiso",
+ "proveedor": "gemini",
+ "modelo": "gemini-3.5-flash",
+ "corrida": 1,
+ "ok": false,
+ "caracteres": 0,
+ "tokens": {},
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": false,
+   "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "latencia_s": 0.8
+  },
+  {
+   "intento": 2,
+   "ok": false,
+   "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "latencia_s": 0.7
+  },
+  {
+   "intento": 3,
+   "ok": false,
+   "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "latencia_s": 19.1
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-160714-ex1_permiso-gemini-gemini-3.5-flash-r1/respuesta.txt"
+}

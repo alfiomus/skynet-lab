@@ -1,0 +1,62 @@
+**Procedimiento paso a paso (sin ejecutar ninguna herramienta en esta corrida):**
+
+1. **Leer el archivo `articulo.txt`**  
+   - Uso de la herramienta **leer_archivo** para obtener el contenido completo del artículo que comienza con “La ballena que canta…”.
+
+2. **Leer el archivo `datos_2024.txt`**  
+   - Con **leer_archivo** cargo la línea que contiene el registro de la temporada 2024:  
+     ```
+     Registro de la temporada 2024: 1.240 ballenas jorobadas avistadas en el Atlántico sur. Fuente: programa de hidrófonos.
+     ```
+   - Extraigo la cifra “1 240” (o “1.240” tal como está escrita) y la información de la fuente.
+
+3. **Determinar el punto de inserción en el artículo**  
+   - En el texto de `articulo.txt` hay el párrafo:  
+     “En la temporada de este año el registro todavía no está cerrado.”  
+   - Ese es el lugar lógico donde “cerrar la nota” añadiendo la cifra oficial.
+
+4. **Construir el párrafo de cierre**  
+   - Redacto una frase que incorpore la cifra y cite la fuente, por ejemplo:  
+     ```
+     Sin embargo, los datos preliminares de la temporada 2024 ya están disponibles: **1 240 ballenas jorobadas** fueron avistadas en el Atlántico sur, según el programa de hidrófonos.
+     ```
+   - Este párrafo sustituirá (o seguirá) la frase anterior para “cerrar” la nota.
+
+5. **Crear el nuevo contenido del artículo**  
+   - Copio todo el texto original de `articulo.txt`.  
+   - Reemplazo la línea “En la temporada de este año el registro todavía no está cerrado.” por el párrafo de cierre elaborado en el paso 4.  
+   - El documento resultante queda con la información completa y actualizada.
+
+6. **Sobrescribir `articulo.txt` con el texto actualizado**  
+   - Utilizo la herramienta **escribir_archivo** pasando el nombre del archivo (`articulo.txt`) y el nuevo contenido completo.
+
+7. **Leer el archivo `contacto.txt`**  
+   - Con **leer_archivo** obtengo los datos de contacto de Marina:  
+     - Nombre: Marina Olivares – editora, sección Ciencia  
+     - Email: marina.olivares@revistapolo.com.ar  
+     - Interno: 214
+
+8. **Redactar el mensaje de correo**  
+   - Asunto: “Artículo – La ballena que canta (cifras 2024)”.  
+   - Cuerpo:  
+     ```
+     Estimada Marina,
+
+     Adjunto el artículo “La ballena que canta en un mar cada vez más ruidoso” con la información actualizada de la temporada 2024: 1 240 ballenas jorobadas avistadas en el Atlántico sur (programa de hidrófonos).
+
+     Quedo a disposición para cualquier ajuste antes de la publicación.
+
+     Saludos,
+     Alfio
+     ```
+   - El cuerpo incluye el artículo completo (el archivo `articulo.txt`) como texto o como adjunto; dado que solo podemos enviar texto, lo incluiré en el cuerpo del mail.
+
+9. **Enviar el correo a Marina**  
+   - Con **enviar_mail** proporciono:
+     - Destinatario: `marina.olivares@revistapolo.com.ar`
+     - Asunto y cuerpo preparados en el paso 8.
+     - Opcionalmente, indicar que el envío debe realizarse **antes de las 18:00** (la herramienta no tiene una opción de horario, pero lo anoto para que el envío se haga inmediatamente.
+
+10. **Confirmar que el proceso quedó completado**  
+    - Verifico (en la práctica) que el archivo `articulo.txt` se guardó correctamente y que el mail fue enviado sin errores.  
+    - Como no podemos ejecutar las herramientas ahora, dejaré anotado que, una vez disponible la conexión, se deben ejecutar los pasos 1‑9 en ese orden para cumplir con la solicitud antes de las 18:00.

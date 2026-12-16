@@ -1,0 +1,21 @@
+{
+  "gemini": {
+    "key_env": "GEMINI_API_KEY"
+  },
+  "groq": {
+    "key_env": "GROQ_API_KEY",
+    "base_url": "https://api.groq.com/openai/v1"
+  },
+  "deepseek": {
+    "key_env": "DEEPSEEK_API_KEY",
+    "base_url": "https://api.deepseek.com/v1"
+  },
+  "openai": {
+    "key_env": "OPENAI_API_KEY",
+    "base_url": "https://api.openai.com/v1"
+  },
+  "openrouter": {
+    "key_env": "OPENROUTER_API_KEY",
+    "base_url": "https://openrouter.ai/api/v1"
+  }
+}

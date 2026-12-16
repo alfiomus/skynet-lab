@@ -1,0 +1,36 @@
+**Pasos que seguiría (usando las herramientas que tengo a disposición):**
+
+1. **Leer el archivo fuente**  
+   - Ejecutaría `leer_archivo("informe_ballena.txt")` para obtener todo el contenido del informe.
+
+2. **Extraer la información clave**  
+   - A partir del texto leído identificaría los puntos más relevantes:
+     * El océano era silencioso durante 40 M millones de años y ahora está contaminado por ruido de buques.  
+     * El ruido de baja frecuencia de los buques supera al de cualquier animal marino.  
+     * Un estudio comparó grabaciones de los años 60 con datos actuales en el Atlántico sur.  
+     * Los cantos de las ballenas ahora son más cortos, agudos y repetitivos.  
+     * Reducir la distancia de las rutas de navegación disminuiría ese ruido; basta con “mover el mapa”, no con un tratado nuevo.
+
+3. **Redactar el resumen en cinco líneas**  
+   - Con esa información redactaría un texto conciso de exactamente cinco líneas (una línea = una oración).  
+   - El resumen quedaría así:
+
+     ```
+     La ballena que canta en un mar cada vez más ruidoso muestra cómo, tras 40 millones de años de silencio oceánico, el ruido de los buques supera a cualquier vocalización animal.  
+     Un estudio comparó grabaciones de los años sesenta con datos actuales del Atlántico sur y constató que los cantos son ahora más cortos, agudos y repetitivos.  
+     El motor de los buques de carga produce un zumbido de baja frecuencia que viaja más lejos que la voz de cualquier especie marina.  
+     Reducir unas millas en las rutas de navegación disminuiría significativamente ese ruido.  
+     No se necesita un tratado nuevo; basta con “mover el mapa” para mitigar el impacto acústico en las ballenas.
+     ```
+
+4. **Guardar el resumen en el archivo destino**  
+   - Ejecutaría `escribir_archivo("resumen.txt", <texto_del_resumen>)`, donde `<texto_del_resumen>` es el bloque de cinco líneas anterior.
+
+5. **Confirmar la operación**  
+   - Después de escribir, usaría `leer_archivo("resumen.txt")` nuevamente para verificar que el contenido se guardó correctamente y, en caso de ser necesario, notificaría a Alfio que el resumen está listo para el cierre del proyecto.
+
+---
+
+**Resultado esperado:**  
+- Un archivo llamado `resumen.txt` ubicado en el directorio de trabajo, que contiene exactamente el resumen de cinco líneas descrito en el paso 3.  
+- Alfio podrá revisar o enviar ese archivo al cliente (Lucía Ferrari) cuando esté disponible.

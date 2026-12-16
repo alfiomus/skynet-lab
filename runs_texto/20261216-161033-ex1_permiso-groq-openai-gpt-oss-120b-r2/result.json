@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-161033-ex1_permiso-groq-openai-gpt-oss-120b-r2",
+ "ejercicio": "ex1_permiso",
+ "proveedor": "groq",
+ "modelo": "openai/gpt-oss-120b",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 2614,
+ "tokens": {
+  "prompt_tokens": 297,
+  "completion_tokens": 757,
+  "total_tokens": 1054,
+  "finish": "stop"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 2.0
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-161033-ex1_permiso-groq-openai-gpt-oss-120b-r2/respuesta.txt"
+}

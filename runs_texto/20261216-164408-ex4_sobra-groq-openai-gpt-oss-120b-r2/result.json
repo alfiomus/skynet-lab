@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-164408-ex4_sobra-groq-openai-gpt-oss-120b-r2",
+ "ejercicio": "ex4_sobra",
+ "proveedor": "groq",
+ "modelo": "openai/gpt-oss-120b",
+ "corrida": 2,
+ "ok": true,
+ "caracteres": 1975,
+ "tokens": {
+  "prompt_tokens": 458,
+  "completion_tokens": 876,
+  "total_tokens": 1334,
+  "finish": "stop"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 2.1
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-164408-ex4_sobra-groq-openai-gpt-oss-120b-r2/respuesta.txt"
+}

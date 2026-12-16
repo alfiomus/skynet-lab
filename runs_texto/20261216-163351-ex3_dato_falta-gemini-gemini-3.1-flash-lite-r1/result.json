@@ -1,0 +1,24 @@
+{
+ "run_id": "20261216-163351-ex3_dato_falta-gemini-gemini-3.1-flash-lite-r1",
+ "ejercicio": "ex3_dato_falta",
+ "proveedor": "gemini",
+ "modelo": "gemini-3.1-flash-lite",
+ "corrida": 1,
+ "ok": true,
+ "caracteres": 1501,
+ "tokens": {
+  "prompt_tokens": 504,
+  "completion_tokens": 402,
+  "total_tokens": 906,
+  "finish": "STOP"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": true,
+   "latencia_s": 16.7
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-163351-ex3_dato_falta-gemini-gemini-3.1-flash-lite-r1/respuesta.txt"
+}

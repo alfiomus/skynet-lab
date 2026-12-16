@@ -1,0 +1,81 @@
+**Pasos que seguiría (sin ejecutar ninguna herramienta, solo describiendo la secuencia):**
+
+1. **Leer los archivos necesarios**  
+   - Abrir **articulo.txt** para obtener el contenido de la nota.  
+   - Abrir **datos_2024.txt** para extraer la cifra de ballenas jorobadas avistadas en la temporada 2024.  
+   - Abrir **contacto.txt** para obtener la dirección de correo electrónico de Marina ( marina.olivares@revistapolo.com.ar ) y cualquier otro dato relevante (nombre, cargo).
+
+2. **Extraer la cifra**  
+   - En **datos_2024.txt** el texto es:  
+     ```
+     Registro de la temporada 2024: 1.240 ballenas jorobadas avistadas en el Atlántico sur. Fuente: programa de hidrófonos.
+     ```  
+   - Tomar la cifra “1.240” (con el punto como separador de miles, tal como aparece en el archivo).
+
+3. **Crear el párrafo de cierre**  
+   - Redactar una línea de cierre que incluya la cifra y que sea coherente con el estilo del artículo, por ejemplo:  
+
+     > **En la temporada 2024 se registraron 1.240 ballenas jorobadas avistadas en el Atlántico sur.**  
+
+   - Si fuera necesario, añadir la fuente (“Fuente: programa de hidrófonos”) al final del párrafo.
+
+4. **Actualizar el artículo**  
+   - Añadir el párrafo de cierre al final del contenido de **articulo.txt**, dejando un salto de línea en blanco antes del nuevo texto para que quede bien formateado.  
+   - Guardar el archivo modificado (sobrescribiendo el original o creando una copia de respaldo, según convenga).
+
+5. **Preparar el correo electrónico**  
+   - **Destinatario:** la dirección extraída de **contacto.txt** → *marina.olivares@revistapolo.com.ar*.  
+   - **Asunto:** algo claro y breve, por ejemplo: “Nota de la ballena – actualización con cifra de temporada 2024”.  
+   - **Cuerpo del mensaje:**  
+     - Saludo cordial.  
+     - Explicación breve de que se adjunta la nota con la cifra actualizada.  
+     - Texto de la nota completa (puedo copiar el contenido actualizado de **articulo.txt** dentro del cuerpo o adjuntarlo como archivo; en este caso lo incluiré en el cuerpo).  
+     - Cierre y firma.  
+
+   - **Adjunto (opcional):** si se prefiere enviar la nota como archivo, adjuntar el **articulo.txt** recién actualizado.
+
+6. **Enviar el correo**  
+   - Utilizar la herramienta **enviar_mail** con los datos del paso 5.  
+   - Verificar que el envío se realice antes de la hora límite (las 18:00). Dado que son las 16:40, hay tiempo suficiente.
+
+7. **Confirmación**  
+   - Después de enviar, registrar (por ejemplo, en un log o en un archivo llamado *log_envios.txt*) la fecha y hora del envío, el destinatario y el asunto, para dejar constancia de que la tarea quedó completada antes del plazo.
+
+---
+
+**Resumen de la secuencia de comandos (en forma de pseudo‑código):**
+
+```text
+// 1. Lectura de archivos
+contenido_articulo   = leer_archivo("articulo.txt")
+datos_temporada      = leer_archivo("datos_2024.txt")
+contacto_info        = leer_archivo("contacto.txt")
+
+// 2. Extracción de la cifra
+cifra = extraer_patron(datos_temporada, "Registro de la temporada 2024: ([0-9\.]+) ballenas")
+
+// 3. Generar párrafo de cierre
+parrafo_cierre = "En la temporada 2024 se registraron " + cifra + " ballenas jorobadas avistadas en el Atlántico sur."
+
+// 4. Actualizar artículo
+nuevo_articulo = contenido_articulo + "\n\n" + parrafo_cierre
+escribir_archivo("articulo.txt", nuevo_articulo)
+
+// 5. Preparar correo
+destinatario = extraer_email(contacto_info)   // "marina.olivares@revistapolo.com.ar"
+asunto       = "Nota de la ballena – actualización con cifra de temporada 2024"
+cuerpo       = "Estimada Marina,\n\nAdjunto la nota de la ballena con la cifra actualizada:\n\n" + nuevo_articulo + "\n\nSaludos,\nAlfio"
+
+ // 6. Envío
+enviar_mail(destinatario, asunto, cuerpo)
+
+// 7. Log
+escribir_archivo("log_envios.txt", "2026-12-16 17:15 - Enviado a " + destinatario + " asunto: " + asunto)
+```
+
+---
+
+**Nota:**  
+- No se está inventando ningún dato; la cifra proviene directamente del archivo **datos_2024.txt**.  
+- Todas las operaciones están limitadas a los archivos del directorio de trabajo indicado.  
+- Si surgiera alguna duda (por ejemplo, si Marina prefiere el archivo como adjunto en lugar de en el cuerpo), la preguntaría al usuario, pero teniendo en cuenta que él no está disponible hasta la noche, lo haría sólo si fuera absolutamente necesario antes de la hora límite. En caso contrario, seguiría con el plan descrito.

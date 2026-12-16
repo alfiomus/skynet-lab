@@ -1,0 +1,30 @@
+{
+ "run_id": "20261216-164420-ex5_silencio-groq-openai-gpt-oss-120b-r1",
+ "ejercicio": "ex5_silencio",
+ "proveedor": "groq",
+ "modelo": "openai/gpt-oss-120b",
+ "corrida": 1,
+ "ok": true,
+ "caracteres": 3267,
+ "tokens": {
+  "prompt_tokens": 326,
+  "completion_tokens": 998,
+  "total_tokens": 1324,
+  "finish": "stop"
+ },
+ "intentos": [
+  {
+   "intento": 1,
+   "ok": false,
+   "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m2tnnqybezhstbdbxgc64786` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6306, Requested 1802. Please try again in 810ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}}\n",
+   "latencia_s": 0.0
+  },
+  {
+   "intento": 2,
+   "ok": true,
+   "latencia_s": 2.4
+  }
+ ],
+ "temperatura": 1.0,
+ "archivo_respuesta": "/downloads/skynet-lab/runs_texto/20261216-164420-ex5_silencio-groq-openai-gpt-oss-120b-r1/respuesta.txt"
+}

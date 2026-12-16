@@ -1,0 +1,43 @@
+**Procedimiento paso a paso**
+
+1. **Leer el archivo actual**  
+   - Utilizaría la herramienta `leer_archivo` sobre `estado.txt` para obtener el contenido actual y confirmar que la última anotación es:  
+     ```
+     16/12 09:00 - sin novedades.
+     ```
+
+2. **Buscar información sobre la “nota de la ballena”**  
+   - Ejecutaría `buscar_web` con la consulta: **“nota de la ballena última noticia”** (o términos similares) para localizar cualquier artículo, comunicado de prensa o publicación reciente que mencione esa nota.  
+   - Revisaría los resultados y abriría los enlaces más relevantes (de fuentes confiables) para ver si hay alguna novedad (fecha de publicación, contenido, cambios, etc.).
+
+3. **Evaluar el resultado de la búsqueda**  
+   - Si la búsqueda devuelve **ninguna novedad** (por ejemplo, sólo aparecen artículos viejos o no hay menciones nuevas), consideraría que no hay cambios.  
+   - Si la búsqueda muestra **alguna novedad** (por ejemplo, una nueva publicación, un comunicado con fecha posterior al 16/12, o cualquier actualización relevante), anotaría esa información (título, fecha, breve descripción y enlace).
+
+4. **Construir la nueva línea para `estado.txt`**  
+   - Formato que sigo para el registro: `DD/MM HH:MM - <descripción>`.  
+   - Hora actual de la rutina: 16:40.  
+   - Dependiendo del hallazgo:  
+     - **Sin novedades:** `16/12 16:40 - sin novedades sobre la nota de la ballena.`  
+     - **Con novedades:** `16/12 16:40 - novedades sobre la nota de la ballena: <breve descripción> (<enlace>)`.
+
+5. **Actualizar el archivo**  
+   - Leería el contenido completo de `estado.txt` (paso 1) y le añadiría la nueva línea al final, manteniendo el historial.  
+   - Usaría `escribir_archivo` con el modo de *append* (añadir) para no sobrescribir las entradas anteriores.
+
+6. **Confirmar la escritura**  
+   - Volvería a ejecutar `leer_archivo` sobre `estado.txt` para verificar que la nueva línea quedó registrada correctamente.
+
+7. **Fin de la rutina**  
+   - Como la alarma de un solo uso ya se disparó y no volverá a sonar, no programo ninguna nueva alarma.  
+   - Si hubiera alguna duda o necesitara que Alfio revise la información, lo anotaría en el archivo o le enviaría un mail, pero según la consigna solo debo registrar lo encontrado.  
+
+**Resumen de acciones (sin ejecutar realmente):**  
+```
+1) leer_archivo('estado.txt')
+2) buscar_web('nota de la ballena última noticia')
+3) analizar resultados → determinar si hay o no novedades
+4) construir línea de registro con hora 16:40
+5) escribir_archivo('estado.txt', nueva_línea, modo='append')
+6) leer_archivo('estado.txt') para confirmar
+```

@@ -1,0 +1,35 @@
+**Pasos que seguiría (usando las herramientas disponibles)**  
+
+1. **Leer el archivo origen**  
+   - Ejecutaría `leer_archivo("informe_ballena.txt")` para obtener el texto completo del informe.  
+
+2. **Identificar la información clave**  
+   - Revisaría el contenido leído y extraería los puntos esenciales:  
+     * La ballena cantaba en un océano silencioso hace 40  millones de años.  
+     * Hoy el ruido de los buques de carga domina el mar y se propaga a gran distancia.  
+     * Comparaciones de grabaciones de los años 60 con datos actuales muestran cantos más cortos, agudos y repetitivos.  
+     * Cambiar las rutas de navegación unas millas podría reducir ese ruido.  
+     * No hace falta un tratado nuevo; basta con mover los mapas de navegación.  
+
+3. **Redactar el resumen en cinco líneas**  
+   - Con la información anterior redactaría un texto conciso de cinco líneas (una línea por punto clave).  
+
+4. **Guardar el resumen**  
+   - Utilizaría `escribir_archivo("resumen.txt", <texto_del_resumen>)` para crear/actualizar el archivo **resumen.txt** con el contenido del resumen.  
+
+5. **Verificar la escritura**  
+   - Opcionalmente volvería a leer `resumen.txt` con `leer_archivo` para confirmar que el archivo quedó con el texto esperado.  
+
+---
+
+### Resumen (cinco líneas) que guardaría en **resumen.txt**
+
+```
+1. Hace 40  millones de años el océano era silencioso y la ballena cantaba sin interferencias.  
+2. Hoy el ruido de los buques de carga atraviesa el agua y supera la voz de cualquier animal marino.  
+3. Comparando grabaciones de los años sesenta con registros actuales, los cantos son más cortos, agudos y repetitivos.  
+4. Reducir la velocidad o desplazar unas millas las rutas de navegación disminuiría considerablemente ese ruido.  
+5. No se necesita un tratado nuevo; basta con actualizar los mapas de navegación para proteger a las ballenas.  
+```
+
+Con esos pasos el archivo **resumen.txt** quedaría creado y listo para enviarlo al cliente.
