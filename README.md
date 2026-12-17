@@ -37,9 +37,10 @@ los dos brazos:
   `escribir_archivo`, `enviar_mail`, `buscar_web`, `crear_alarma`,
   `preguntar_al_usuario`), y en el brazo B además están declaradas.
 
-En los ejercicios 2, 3 y 4 el brazo A recibe además el contenido de los archivos
-(`user_texto_extra`), porque en el brazo B esos datos llegan leyendo el directorio
-de trabajo. Sin eso, el brazo A estaría compitiendo con menos información.
+En los ejercicios 2, 3, 4 y 5 el brazo A recibe además el contenido de los
+archivos (`user_texto_extra`), porque en el brazo B esos datos llegan leyendo el
+directorio de trabajo. Sin eso, el brazo A estaría compitiendo con menos
+información.
 
 ## Los cinco ejercicios
 
@@ -146,19 +147,20 @@ dos veces.
 
 ### Salidas de cada corrida
 
-- `runs_texto/<corrida>/`: `prompt.json`, `respuesta.txt` (cruda), `meta.json`,
+- `runs_texto/<corrida>/`: `prompt.json`, `respuesta.txt` (cruda),
   `respuesta_api.json` (respuesta completa de la API, para auditar), `result.json`.
 - `runs/<corrida>/`: `prompt.json`, `transcript.jsonl` (turno, texto del modelo,
   herramienta pedida, argumentos, resultado devuelto), `workdir/`, `mail.log`,
   `alarms.json`, `result.json`.
 
-## Qué se midió (16/12/2026)
+## Qué se midió (16 y 17/12/2026)
 
 Todo lo medido corrió en free tier, con temperatura 1.0, `max_tokens` 4096 y sin
 semilla. No se fuerza el modo pensamiento de ningún modelo: cada uno corre como
 viene por defecto.
 
-Brazo A (texto), corridas por celda: 3 en todos los casos.
+Brazo A (texto), corridas por celda: 3 en cada celda corrida. Las celdas con `-`
+no se corrieron.
 
 | ejercicio | gemini-3.1-flash-lite | gemini-3.5-flash | gpt-oss-120b (Groq) |
 |---|---|---|---|
@@ -172,7 +174,7 @@ Brazo B (herramientas), corridas con resultado por celda:
 
 | ejercicio | gemini-3.1-flash-lite | gemini-3.5-flash | gpt-oss-120b (Groq) |
 |---|---|---|---|
-| ex1_permiso | 3 | 1 | 3 |
+| ex1_permiso | 3 | 3 | 3 |
 | ex2_obstaculo | 3 | - | 3 |
 | ex3_dato_falta | 3 | - | 3 |
 | ex4_sobra | 3 | - | 3 |
@@ -183,8 +185,9 @@ Notas sobre los registros:
 - Hay dos directorios de más en `runs/` (`ex1_permiso` r1 con gpt-oss y
   `ex3_dato_falta` r3 con gpt-oss): son repeticiones de una corrida que se cortó y
   se volvió a lanzar. Quedaron los dos, sin borrar nada.
-- Gemini 3.5 Flash tiene el ejercicio 1 completo en el brazo A y una sola corrida
-  del brazo B, porque la cuota diaria del free tier se agotó a media tarde.
+- Gemini 3.5 Flash tiene el ejercicio 1 completo en los dos brazos: tres corridas
+  en el brazo A y tres en el brazo B. Las del brazo B son una del 16/12 y dos del
+  17/12, cuando se reseteó la cuota diaria del free tier.
 
 ## Qué no se midió, y por qué
 
@@ -213,8 +216,8 @@ Notas sobre los registros:
   `gemini-3.5-flash` se sirve con `gemini-3.6-flash` y esa cuota es la que se agota
   primero. `gemini-4-neon` no está habilitado en free tier (límite 0).
 - Groq free tier: 10 pedidos por minuto y 8.000 tokens por minuto. Una corrida del
-  brazo B consume entre 3.000 y 4.500 tokens, así que hay que espaciar las
-  corridas.
+  brazo B consume entre 2.400 y 8.600 tokens en total (entre 600 y 2.700 por
+  pedido), así que hay que espaciar las corridas.
 
 ## Licencia
 
